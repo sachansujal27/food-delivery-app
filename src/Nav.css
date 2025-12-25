@@ -1,0 +1,65 @@
+.First {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 300px;
+  margin-top: 20px;
+}
+
+.Food {
+  color: black;
+  background-color: rgb(159, 242, 34);
+  width: 50px;
+  height: 50px;
+  font-size: 30px;
+  display: block;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0, 25);
+  border-radius: 8px;
+  margin-left: 8px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+.bag {
+  font-size: 30px;
+  margin-left: -400px;
+  cursor: pointer;
+}
+
+.search {
+  color: gray;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: -350px;
+}
+
+input {
+  padding: 8px 12px;
+  border: 2px solid green;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  width: 500px;
+}
+
+input.moveRight {
+  margin-left: 50px;
+}
+
+.input-absolute {
+  position: absolute;
+  top: 50px;
+  left: 100px;
+}
+
+.text {
+  background-color: blue;
+}
+
+.Bag {
+  cursor: pointer;
+  background-color: rgb(159, 242, 34);
+  width: 80px;
+  height: 30px;
+  border: 2px solid black;
+  border-radius: 10px;
+}

@@ -1,0 +1,122 @@
+.All {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+.first1:hover {
+  background-color: greenyellow;
+}
+.first2:hover {
+  background-color: greenyellow;
+}
+.first3:hover {
+  background-color: greenyellow;
+}
+.first4:hover {
+  background-color: greenyellow;
+}
+.first5:hover {
+  background-color: greenyellow;
+}
+.first6:hover {
+  background-color: greenyellow;
+}
+.first7:hover {
+  background-color: greenyellow;
+}
+
+.first1 {
+  width: 160px;
+  height: 180px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px green;
+  cursor: pointer;
+}
+.first2 {
+  width: 160px;
+  height: 180px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px green;
+  cursor: pointer;
+}
+.first3 {
+  width: 160px;
+  height: 180px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px green;
+  cursor: pointer;
+}
+.first4 {
+  width: 160px;
+  height: 180px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px green;
+  cursor: pointer;
+}
+.first5 {
+  width: 160px;
+  height: 180px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px green;
+  cursor: pointer;
+}
+.first6 {
+  width: 160px;
+  height: 180px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px green;
+  cursor: pointer;
+}
+.first7 {
+  width: 160px;
+  height: 180px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px green;
+  cursor: pointer;
+}
+
+.first1 h3 {
+  padding-left: 50px;
+  color: green;
+}
+.first2 h3 {
+  padding-left: 50px;
+  color: green;
+}
+.first3 h3 {
+  padding-left: 50px;
+  color: green;
+}
+.first4 h3 {
+  padding-left: 50px;
+  color: green;
+}
+.first5 h3 {
+  padding-left: 50px;
+  color: green;
+}
+.first6 h3 {
+  padding-left: 50px;
+  color: green;
+}
+.first7 h3 {
+  padding-left: 50px;
+  color: green;
+}
+
+.all {
+  width: 130px;
+  height: 130px;
+  padding-left: 30px;
+  color: green;
+}
